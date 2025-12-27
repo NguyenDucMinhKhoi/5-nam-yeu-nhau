@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 Năm Bên Nhau 💕</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Easter egg message -->
+    <div id="easter-egg" class="easter-egg">Em là điều anh chọn mỗi ngày. 💕</div>
+
+    <!-- Background Music Player -->
+    <!-- *** THAY FILE NHẠC: Tải nhạc "Mê em - Khắc Việt" và lưu vào assets/me-em.mp3 *** -->
+    <div class="music-player">
+        <audio id="bg-music" loop>
+            <source src="assets/me-em.mp3" type="audio/mpeg">
+        </audio>
+        <button class="music-toggle" onclick="toggleMusic()" title="Bật/Tắt nhạc">
+            <span class="music-icon">🎵</span>
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="typing-text" data-text="Hi bé Xuân An… tụi mình 5 năm rồi đó."></h1>
+            <button class="scroll-btn" onclick="document.getElementById('timeline').scrollIntoView({behavior: 'smooth'})">
+                Scroll with me
+                <span class="arrow">↓</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="timeline">
+        <h2 class="section-title fade-in">Our Journey Together</h2>
+        
+        <!-- Year 1 -->
+        <div class="timeline-item fade-in">
+            <div class="timeline-content">
+                <div class="year-decorations">
+                    <span class="deco-icon">�</span>
+                    <span class="deco-icon">✨</span>
+                </div>
+                <div class="year-label">Năm 1 (2020)</div>
+                <h3>Khi Trái Tim Bắt Đầu Nói</h3>
+                <p>Đó là năm 2020, giữa mùa dịch, anh gặp em. Một cô gái với nụ cười rạng rỡ, làm tan chảy mọi sự kích bách của thế giới bên ngoài.</p>
+                <p>Những cuộc gọi video đêm khuya, những tin nhắn chúc ngủ ngon mỗi tối. Em đã trở thành thói quen đẹp nhất của anh.</p>
+                <p>"Xuân An ạ!" - cái tên ấy bắt đầu xuất hiện trong mỗi suy nghĩ của anh.</p>
+            </div>
+            <div class="photo-container">
+                <div class="photo-slider">
+                    <div class="slider-track">
+                        <img src="assets/0843ab747d48f216ab5934.jpg" alt="Year 1 - 1" class="photo">
+                        <img src="assets/17313119e725687b313435.jpg" alt="Year 1 - 2" class="photo">
+                        <img src="assets/1a9674caa5f62aa873e727.jpg" alt="Year 1 - 3" class="photo">
+                        <img src="assets/2ce41fccc9f046ae1fe136.jpg" alt="Year 1 - 4" class="photo">
+                        <img src="assets/343c1499c2a54dfb14b431.jpg" alt="Year 1 - 5" class="photo">
+                        <img src="assets/37bb938242becde094af23.jpg" alt="Year 1 - 6" class="photo">
+                        <img src="assets/38643ce8edd4628a3bc514.jpg" alt="Year 1 - 7" class="photo">
+                    </div>
+                    <button class="slider-btn prev" onclick="moveSlide(this, -1)">‹</button>
+                    <button class="slider-btn next" onclick="moveSlide(this, 1)">›</button>
+                    <div class="slider-dots">
+                        <span class="dot active" onclick="goToSlide(this, 0)"></span>
+                        <span class="dot" onclick="goToSlide(this, 1)"></span>
+                        <span class="dot" onclick="goToSlide(this, 2)"></span>
+                        <span class="dot" onclick="goToSlide(this, 3)"></span>
+                        <span class="dot" onclick="goToSlide(this, 4)"></span>
+                        <span class="dot" onclick="goToSlide(this, 5)"></span>
+                        <span class="dot" onclick="goToSlide(this, 6)"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Year 2 -->
+        <div class="timeline-item fade-in reverse">
+            <div class="timeline-content">
+                <div class="year-decorations">
+                    <span class="deco-icon">🌺</span>
+                    <span class="deco-icon">🌸</span>
+                </div>
+                <div class="year-label">Năm 2 (2021)</div>
+                <h3>Yêu Trong Từng Khoảnh Khắc</h3>
+                <p>Anh học thuộc lòng mọi thói quen của em. Cách em uống trà sữa, cách em ăn ngon miệng, nhìn em trong rất hạnh phúc.</p>
+                <p>Những hôm chúng ta cùng nhau đi chơi ở cạnh nhau. Em biến nơi có em và anh thành một nơi gọi là "nhà".</p>
+                <p>"Anh ơi, em đói!" - Câu nói em thường nói nhất, và anh thích nghe nó nhất.</p>
+            </div>
+            <div class="photo-container">
+                <div class="photo-slider">
+                    <div class="slider-track">
+                        <img src="assets/3e71642db5113a4f630026.jpg" alt="Year 2 - 1" class="photo">
+                        <img src="assets/402707c0d6fc59a200ed17.jpg" alt="Year 2 - 2" class="photo">
+                        <img src="assets/4a82d34903758c2bd5641.jpg" alt="Year 2 - 3" class="photo">
+                        <img src="assets/4c34f0d626eaa9b4f0fb32.jpg" alt="Year 2 - 4" class="photo">
+                        <img src="assets/509155b6848a0bd4529b25.jpg" alt="Year 2 - 5" class="photo">
+                        <!-- <img src="assets/559dc4db14e79bb9c2f613.jpg" alt="Year 2 - 6" class="photo"> -->
+                        <img src="assets/55a06b6fba53350d6c4216.jpg" alt="Year 2 - 7" class="photo">
+                        <img src="assets/57929936480ac7549e1b15.jpg" alt="Year 2 - 8" class="photo">
+                    </div>
+                    <button class="slider-btn prev" onclick="moveSlide(this, -1)">‹</button>
+                    <button class="slider-btn next" onclick="moveSlide(this, 1)">›</button>
+                    <div class="slider-dots">
+                        <span class="dot active" onclick="goToSlide(this, 0)"></span>
+                        <span class="dot" onclick="goToSlide(this, 1)"></span>
+                        <span class="dot" onclick="goToSlide(this, 2)"></span>
+                        <span class="dot" onclick="goToSlide(this, 3)"></span>
+                        <span class="dot" onclick="goToSlide(this, 4)"></span>
+                        <span class="dot" onclick="goToSlide(this, 5)"></span>
+                        <span class="dot" onclick="goToSlide(this, 6)"></span>
+                        <span class="dot" onclick="goToSlide(this, 7)"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Year 3 -->
+        <div class="timeline-item fade-in">
+            <div class="timeline-content">
+                <div class="year-decorations">
+                    <span class="deco-icon">�</span>
+                    <span class="deco-icon">⛵</span>
+                </div>
+                <div class="year-label">Năm 3 (2022)</div>
+                <h3>Khi Em Lên Đường, Anh Ở Lại</h3>
+                <p>Năm ấy, em nhận được thư báo du học. Anh vui cho em, nhưng trong lòng có nỗi lo âu thầm kín: liệu tình yêu của chúng mình có đủ mạnh để vượt qua khoảng cách không?</p>
+                <p>Những ngày cuối trước khi em đi, anh cố gắng ghi nhớ từng khoảnh khắc. Cách em cười, giọng nói của em, cảm giác được nắm tay em. Vì anh biết sắp phải nhớ tất cả qua màn hình điện thoại.</p>
+                <p>Ngày em lên đường, anh đưa em ra sân bay. "Em đi nhé, anh sẽ đợi em." - Câu nói ngắn ngủi, nhưng là lời hứa anh giữ mãi trong tim.</p>
+            </div>
+            <div class="photo-container">
+                <div class="photo-slider">
+                    <div class="slider-track">
+                        <img src="assets/5b55ae377f0bf055a91a29.jpg" alt="Year 3 - 1" class="photo">
+                        <img src="assets/6cb699a44898c7c69e8919.jpg" alt="Year 3 - 2" class="photo">
+                        <img src="assets/6d662381f2bd7de324ac18.jpg" alt="Year 3 - 3" class="photo">
+                        <img src="assets/78ddad227d1ef240ab0f2.jpg" alt="Year 3 - 4" class="photo">
+                        <img src="assets/9709152dc5114a4f13008.jpg" alt="Year 3 - 5" class="photo">
+                        <img src="assets/995a0563d45f5b01024e22.jpg" alt="Year 3 - 6" class="photo">
+                    </div>
+                    <button class="slider-btn prev" onclick="moveSlide(this, -1)">‹</button>
+                    <button class="slider-btn next" onclick="moveSlide(this, 1)">›</button>
+                    <div class="slider-dots">
+                        <span class="dot active" onclick="goToSlide(this, 0)"></span>
+                        <span class="dot" onclick="goToSlide(this, 1)"></span>
+                        <span class="dot" onclick="goToSlide(this, 2)"></span>
+                        <span class="dot" onclick="goToSlide(this, 3)"></span>
+                        <span class="dot" onclick="goToSlide(this, 4)"></span>
+                        <span class="dot" onclick="goToSlide(this, 5)"></span>
+                        <span class="dot" onclick="goToSlide(this, 6)"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Year 4 -->
+        <div class="timeline-item fade-in reverse">
+            <div class="timeline-content">
+                <div class="year-decorations">
+                    <span class="deco-icon">�</span>
+                    <span class="deco-icon">🌻</span>
+                </div>
+                <div class="year-label">Năm 4 (2023)</div>
+                <h3>Lớn Lên Từ Những Sai Lầm</h3>
+                <p>Chúng mình không còn là hai đứa trẻ ngốc nghếch nữa. Em trưởng thành với những ước mơ riêng, anh trưởng thành với trách nhiệm lớn hơn.</p>
+                <p>Nhưng dù cuộc sống có bận rộn thế nào, anh vẫn dành những giây phút đẹp nhất cho em. Vì em là ưu tiên số một của anh.</p>
+                <p>Anh thấy em khóc, thấy em cười, thấy em thành công. Và anh tự hào vì được đứng cạnh em.</p>
+            </div>
+            <div class="photo-container">
+                <div class="photo-slider">
+                    <div class="slider-track">
+                        <img src="assets/a1ecc5c214fe9ba0c2ef24.jpg" alt="Year 4 - 1" class="photo">
+                        <img src="assets/a6646f75be493117685820.jpg" alt="Year 4 - 2" class="photo">
+                        <img src="assets/bcc0438893b41cea45a512.jpg" alt="Year 4 - 3" class="photo">
+                        <img src="assets/c783debd0e8181dfd8907.jpg" alt="Year 4 - 4" class="photo">
+                        <img src="assets/d04f7a35ab0924577d1828.jpg" alt="Year 4 - 5" class="photo">
+                        <img src="assets/d09bf8a52899a7c7fe889.jpg" alt="Year 4 - 6" class="photo">
+                        <img src="assets/d14ef8ae2892a7ccfe833.jpg" alt="Year 4 - 7" class="photo">
+                        <img src="assets/dcc8548b82b70de954a637.jpg" alt="Year 4 - 8" class="photo">
+                    </div>
+                    <button class="slider-btn prev" onclick="moveSlide(this, -1)">‹</button>
+                    <button class="slider-btn next" onclick="moveSlide(this, 1)">›</button>
+                    <div class="slider-dots">
+                        <span class="dot active" onclick="goToSlide(this, 0)"></span>
+                        <span class="dot" onclick="goToSlide(this, 1)"></span>
+                        <span class="dot" onclick="goToSlide(this, 2)"></span>
+                        <span class="dot" onclick="goToSlide(this, 3)"></span>
+                        <span class="dot" onclick="goToSlide(this, 4)"></span>
+                        <span class="dot" onclick="goToSlide(this, 5)"></span>
+                        <span class="dot" onclick="goToSlide(this, 6)"></span>
+                        <span class="dot" onclick="goToSlide(this, 7)"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Year 5 -->
+        <div class="timeline-item fade-in">
+            <div class="timeline-content">
+                <div class="year-decorations">
+                    <span class="deco-icon">🎉</span>
+                    <span class="deco-icon">�</span>
+                </div>
+                <div class="year-label">Năm 5 (2024-2025)</div>
+                <h3>Nơi Chúng Ta Thuộc Về</h3>
+                <p>5 năm, 60 tháng, 1826 ngày. Mỗi ngày anh đều tìm thấy lý do mới để yêu em hơn ngày hôm qua.</p>
+                <p>Hôm nay anh nhìn em, vẫn với ánh mắt ngưỡng mộ như ngày đầu tiên. Nhưng giờ, anh biết chắc rằng: em là người anh muốn nắm tay đi hết cuộc đời.</p>
+                <p>Cảm ơn em đã chọn anh. Cảm ơn em vì 5 năm tuyệt vời này. Và xin em, hãy tiếp tục ở bên anh cho đến mãi mãi. ❤️</p>
+            </div>
+            <div class="photo-container">
+                <div class="photo-slider">
+                    <div class="slider-track">
+                        <img src="assets/deda40789644191a405530.jpg" alt="Year 5 - 1" class="photo">
+                        <img src="assets/df8e0a95daa955f70cb85.jpg" alt="Year 5 - 2" class="photo">
+                        <img src="assets/e5a3c5b0158c9ad2c39d4.jpg" alt="Year 5 - 3" class="photo">
+                        <img src="assets/e9d3ddc00dfc82a2dbed6.jpg" alt="Year 5 - 4" class="photo">
+                        <img src="assets/f323783ca900265e7f1121.jpg" alt="Year 5 - 5" class="photo">
+                        <img src="assets/f58c469690aa1ff446bb33.jpg" alt="Year 5 - 6" class="photo">
+                        <img src="assets/facb6f9cbfa030fe69b111.jpg" alt="Year 5 - 7" class="photo">
+                    </div>
+                    <button class="slider-btn prev" onclick="moveSlide(this, -1)">‹</button>
+                    <button class="slider-btn next" onclick="moveSlide(this, 1)">›</button>
+                    <div class="slider-dots">
+                        <span class="dot active" onclick="goToSlide(this, 0)"></span>
+                        <span class="dot" onclick="goToSlide(this, 1)"></span>
+                        <span class="dot" onclick="goToSlide(this, 2)"></span>
+                        <span class="dot" onclick="goToSlide(this, 3)"></span>
+                        <span class="dot" onclick="goToSlide(this, 4)"></span>
+                        <span class="dot" onclick="goToSlide(this, 5)"></span>
+                        <span class="dot" onclick="goToSlide(this, 6)"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Things I Never Said Section -->
+    <section id="unsaid" class="unsaid fade-in">
+        <div class="unsaid-content">
+            <h2>Những Điều Anh Chưa Từng Nói</h2>
+            <div class="unsaid-text">
+                <p>Có những đêm anh thức trắng, nhìn điện thoại chờ tin nhắn của em từ nửa vòng trái đất. Anh sợ khoảng cách sẽ làm em quên dần người con trai vẫn đang đợi ở đây.</p>
+                <p>Có những lúc anh ghen tỵ với những người được ở bên em mỗi ngày, được nghe tiếng cười của em trực tiếp, không qua màn hình. Nhưng anh không dám nói, vì sợ em thấy anh yếu đuối.</p>
+                <p>Có những khoảnh khắc anh muốn bỏ tất cả để bay đến bên em. Những lúc em khóc, anh chỉ biết ôm điện thoại và ước rằng mình có thể xuyên không gian để lau nước mắt cho em.</p>
+                <p>Có những ngày anh tự hỏi: "Liệu anh có xứng đáng với tất cả những gì em đã hy sinh không?" Em đã từ bỏ biết bao cơ hội để quay về bên anh, còn anh... chỉ biết đợi.</p>
+                <p class="final-line">Nhưng hôm nay, anh muốn em biết: Em là lý do duy nhất khiến anh tin rằng, yêu thương có thể vượt qua mọi ranh giới. Em là nhà của anh, dù ở bất cứ đâu trên thế giới này.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Right Now Section -->
+    <section id="right-now" class="right-now fade-in">
+        <div class="right-now-container">
+            <div class="right-now-photo">
+                <div class="photo-slider">
+                    <div class="slider-track">
+                        <img src="assets/ec5d4e26d61a5944000b.jpg" alt="Right Now - 1" class="photo large">
+                        <img src="assets/2b1f2469bc55330b6a44.jpg" alt="Right Now - 2" class="photo large">
+                    </div>
+                    <button class="slider-btn prev" onclick="moveSlide(this, -1)">‹</button>
+                    <button class="slider-btn next" onclick="moveSlide(this, 1)">›</button>
+                    <div class="slider-dots">
+                        <span class="dot active" onclick="goToSlide(this, 0)"></span>
+                        <span class="dot" onclick="goToSlide(this, 1)"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="right-now-text">
+                <h2>Right Now</h2>
+                <!-- *** SỬA NỘI DUNG TẠI ĐÂY *** -->
+                <p>Ngay lúc này, anh đang ngồi đây, nhìn lại 5 năm đã qua.</p>
+                <p>Và anh nhận ra rằng, mỗi khoảnh khắc bên em đều đáng trân trọng.</p>
+                <p>Không có gì anh muốn thay đổi, ngoài việc yêu em nhiều hơn mỗi ngày.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promise Section -->
+    <section id="promise" class="promise fade-in">
+        <div class="promise-content">
+            <h2>A Promise</h2>
+            <!-- *** SỬA NỘI DUNG TẠI ĐÂY *** -->
+            <p class="promise-text">
+                Anh hứa sẽ luôn ở đây, bên em, trong mọi thăng trầm của cuộc đời.<br>
+                Anh hứa sẽ yêu em hơn mỗi ngày, cho đến khi thời gian dừng lại.<br>
+                Anh hứa sẽ làm mọi thứ để em luôn mỉm cười.<br><br>
+                Vì em xứng đáng với tất cả những gì tốt đẹp nhất.
+            </p>
+            <button class="letter-btn" onclick="openLetter()">
+                Open the letter
+                <span class="heart">💌</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Letter Modal -->
+    <div id="letter-modal" class="letter-modal">
+        <div class="letter-content">
+            <span class="close-btn" onclick="closeLetter()">&times;</span>
+            <div class="letter-paper">
+                <div class="letter-header">Gửi Xuân An yêu dấu,</div>
+                <!-- *** VIẾT NỘI DUNG THƯ TẠI ĐÂY *** -->
+                <div class="letter-body">
+                    <p>5 năm không phải là một con số nhỏ, nhưng với anh, nó vẫn chưa đủ dài để anh có thể nói hết những gì anh muốn nói với em.</p>
+                    
+                    <p>Cảm ơn em đã cho anh cơ hội được yêu một người tuyệt vời như em. Cảm ơn em đã tin tưởng anh, đã ở bên anh khi anh vấp ngã, đã cười cùng anh trong những khoảnh khắc hạnh phúc nhất.</p>
+                    
+                    <p>Anh không biết tương lai sẽ như thế nào, nhưng anh biết một điều chắc chắn: anh muốn em ở trong mọi tương lai của anh.</p>
+                    
+                    <p>5 năm qua chỉ là khởi đầu. Anh mong chờ 50 năm nữa, 500 năm nữa, và mãi mãi bên em.</p>
+                    
+                    <p class="letter-closing">Yêu em nhiều nhất,<br>Khôi</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
